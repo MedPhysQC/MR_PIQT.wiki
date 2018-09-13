@@ -1,16 +1,18 @@
 # QC MR Philips PIQT Module
 
-## Abstract
+## Summary
 This module attempts to reproduce the PIQT analyses of Philips MR scanners.
 
 ## Status
 Released. The code needs a cleanup.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
